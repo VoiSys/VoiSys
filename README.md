@@ -1,16 +1,15 @@
 # Hi, I'm Cory Albert 👋
 
-I am an integration who has spent 20 years living inside contact center, and telephony environments. I provide the bridge-work for difficult integrations.  I have seen first-hand the needs of agents, supervisors, reporting managers, and system administrators in the contact center world; and also the administration gaps of cloud, prem, and hybrid solutions in telephony. I build integrations that connect telephony, collaboration, and contact center 
+I am an integration who has spent 27 years living inside contact center, and telephony environments. I provide the bridge-work for difficult integrations.  I have seen first-hand the needs of agents, supervisors, reporting managers, and system administrators in the contact center world; and also the administration gaps of cloud, prem, and hybrid solutions in telephony. I build integrations that connect telephony, collaboration, and contact center 
 systems to meet those needs and close those gaps.  I build tools that empower smoother management, and extended capabilities that go above and beyond.
 
 ## What I work with
 
-- **CCaaS / Contact Center:** Webex Contact Center, Zoom, Amazon Connect
-- **UCaaS / Collaboration:** Microsoft Teams, Webex, Zoom
-- **CPaaS:** Twilio, Vonage
-- **Virtualization & Cloud:** VMware, Azure, AWS
-- **Languages & tooling:** Python, JavaScript/Node.js, REST/GraphQL APIs,
-  webhooks
+- **CCaaS / Contact Center:** 
+- **UCaaS / Collaboration:** 
+- **CPaaS:** 
+- **Virtualization & Cloud:** 
+- **Languages & tooling:** 
 
 ## What you'll find here
 
