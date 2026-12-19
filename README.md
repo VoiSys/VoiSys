@@ -7,20 +7,19 @@ systems to meet those needs and close those gaps.  I build tools that empower sm
 
 - **CCaaS / Contact Center:** 
 - **UCaaS / Collaboration:** 
-- **CPaaS:** 
 - **Virtualization & Cloud:** 
 - **Languages & tooling:** 
 
 ## What you'll find here
 
-Working examples of cross-platform integration patterns for multi-vendor abstraction layers that real enterprises need but rarely have clean reference implementations for.
+Working examples of cross-platform integration  for multi-vendor solutions that real enterprises need but rarely have clean reference implementations for.  Engineering resources for integrators in need of niche solutions.
 
 ## Currently building
 
-- Cross-platform presence aggregator — Pulls user presence (available/busy/in-meeting) from Microsoft Teams Graph API, Webex, and Zoom into a unified dashboard or single API endpoint. 
-- Multi-vendor SMS/MMS gateway — Single API in front of Twilio, and Vonage with automatic failover
+- Agentic IVR agent for warm and real world feel that that the hard edges away from the caller experience.  Built with AWS, Twilio, ElevenLabs, and Claude.
+- Cross platform management references for bridges management gaps into a more unified experience.
 
 ## Get in touch
 
 - LinkedIn: https://www.linkedin.com/in/coryalbert/
-- Email: calbert@voisys.io
+- Email: calbert@voipdrs.com
